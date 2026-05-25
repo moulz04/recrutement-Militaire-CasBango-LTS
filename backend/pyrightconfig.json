@@ -1,0 +1,19 @@
+{
+    "include": [
+        "."
+    ],
+    "exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        ".git"
+    ],
+    "extraPaths": [
+        "C:/Users/dell/OD/Bureau/recrutement",
+        "C:/Users/dell/AppData/Roaming/Python/Python314/site-packages",
+        "C:/Python314/Lib/site-packages"
+    ],
+    "typeCheckingMode": "basic",
+    "pythonVersion": "3.14",
+    "pythonPlatform": "Windows",
+    "reportMissingImports": "none"
+}
